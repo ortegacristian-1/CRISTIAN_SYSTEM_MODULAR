@@ -1,0 +1,9 @@
+{
+  "name": "cristian/system-ventas-inventario",
+  "description": "Sistema PHP y MySQL de ventas e inventario con estructura modular y recursos QA",
+  "type": "project",
+  "require": {"php": ">=8.0", "ext-pdo": "*", "ext-pdo_mysql": "*"},
+  "require-dev": {"phpunit/phpunit": "^10.0"},
+  "autoload": {"psr-4": {"CristianSystem\\": "app/"}},
+  "scripts": {"test": "phpunit"}
+}

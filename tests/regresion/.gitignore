@@ -1,0 +1,16 @@
+
+# Archivos sensibles
+.env
+.env.*
+!.env.example
+
+# Dependencias y archivos temporales
+/vendor/
+/node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# Copias de seguridad
+*.bak
+*.tmp

@@ -1,0 +1,11 @@
+RESULTADO DE EJECUCIÓN DE PRUEBAS QA
+Proyecto: CRISTIAN_SYSTEM_MODULAR
+Fecha: 2026-12-01
+Tipo: verificación estática del código fuente
+Resultado: 20 aprobadas / 20 ejecutadas / 0 fallidas
+Entorno de comprobación: PHP 8.4.24 (CLI)
+
+IMPORTANTE:
+La ejecución comprueba que las validaciones asociadas a BUG-001..BUG-020
+están presentes en app/controllers/actions.php. No realiza operaciones en
+MySQL ni sustituye la ejecución manual de los casos UI en el navegador.

@@ -1,0 +1,2 @@
+<?php
+if($page==='profile'){?><h1>Mi cuenta</h1><section class="panel"><p><b>Usuario:</b> <?=h($_SESSION['username'])?> · <b>Rol:</b> <?=h($role)?></p><form method="post"><input type="hidden" name="csrf" value="<?=h(csrf())?>"><input type="hidden" name="action" value="change_password"><div class="grid"><div><?php field('old_password','Contraseña actual','password',true);?></div><div><?php field('new_password','Nueva contraseña (mínimo 8 caracteres)','password',true);?></div></div><button class="btn btn-primary">Actualizar contraseña</button></form></section><?php }
